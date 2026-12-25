@@ -1,0 +1,12 @@
+/target
+**/*.rs.bk
+Cargo.lock
+*.o
+*.a
+*.so
+.DS_Store
+*.log
+/anlandvnc
+/build
+*.pem
+*.key

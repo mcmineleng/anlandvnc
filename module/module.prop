@@ -1,0 +1,6 @@
+id=anlandvnc
+name=AnlandVNC
+version=0.2.0
+versionCode=200
+author=You
+description=Headless Anland consumer: bridge Droidspaces container display to VNC
